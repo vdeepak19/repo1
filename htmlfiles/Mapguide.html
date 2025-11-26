@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Iframe Example using Google map</title>
+     <link rel="stylesheet" type="text/css" href="../css/Mapguide.css" />
+</head>
+<body>
+         <h2>Search Location in Google Map</h2>
+         <h2>2500030100 - abc</h2>
+          <div class="search-box">
+        <input type="text" id="locationInput" placeholder="Enter place... (e.g., KL University)">
+        <button onclick="searchLocation()">Search</button>
+          </div>
+          <iframe id="mapFrame"
+        src="https://www.google.com/maps?q=KL%20University&output=embed">
+          </iframe>
+     
+
+     <script src="../jsfiles/Mapguide.js"></script>
+</body>
+</html>

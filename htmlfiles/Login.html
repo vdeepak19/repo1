@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Login Page</title>
+     <link type="text/css" rel="stylesheet" href="../css/Login.css"> </link>
+</head>
+<body>
+     <div class="container">
+               <div class="left-panel" id="left-panel">
+                    <img src="../images/logo4.png" alt="KLJobportal">
+                    <div class="color-picker">
+                         <div class="color-btn" style="background-color: #0918e6" onclick="deepak1('#0918e6')"></div>
+                         <div class="color-btn" style="background-color: #3ce41f" onclick="deepak1('#3ce41f')"></div>
+                         
+                         <div class="color-btn" style="background-color: #d1e6eb" onclick="deepak1('#d1e6eb')"></div>
+                         <div class="color-btn" style="background-color: #ff0000" onclick="deepak1('#ff0000')"></div>
+                         <div class="color-btn" style="background-color: #09c9e6" onclick="deepak1('#09c9e6')"></div>
+                    </div>
+               </div>
+               <div class="right-panel">
+                    <input type="text" placeholder="Enter your username">
+                    <input type="password" placeholder="Enter your password">
+                    <button>Login</button>
+               </div>
+
+     </div>
+     <script>
+          function deepak1(color)
+          {
+                    document.getElementById('left-panel').style.backgroundColor=color;
+          }
+     </script>
+</body>
+</html>
